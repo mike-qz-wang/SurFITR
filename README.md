@@ -6,9 +6,9 @@
 <h2 align="center">SurFITR: A Dataset for Surveillance Image Forgery Detection and Localisation</h2>
 
 <p align="center">
-  <a href="https://arxiv.org/abs/2604.07101">Paper</a> |
-  <a href="https://huggingface.co/datasets/wqz995/SurFITR">🤗 HuggingFace Dataset</a> |
-  <a href="#">Appendix</a>
+  <a href="https://arxiv.org/abs/2604.07101"><img src="https://img.shields.io/badge/arXiv-2604.07101-b31b1b.svg" alt="arXiv"></a>
+  <a href="https://huggingface.co/datasets/wqz995/SurFITR"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Dataset-yellow.svg" alt="HuggingFace"></a>
+  <a href="#"><img src="https://img.shields.io/badge/Appendix-grey.svg" alt="Appendix"></a>
 </p>
 
 ---
@@ -24,3 +24,16 @@ We present the **Sur**veillance **F**orgery **I**mage **T**est **R**ange (SurFIT
 ## License
 
 This dataset will be released under the [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) license.
+
+## Citation
+
+If you find our work useful, please cite:
+
+```bibtex
+@article{wang2026surfitr,
+  title={SurFITR: A Dataset for Surveillance Image Forgery Detection and Localisation},
+  author={Wang, Qizhou and Pang, Guansong and Leckie, Christopher},
+  journal={arXiv preprint arXiv:2604.07101},
+  year={2026}
+}
+```
