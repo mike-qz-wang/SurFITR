@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://arxiv.org/abs/2604.07101"><img src="https://img.shields.io/badge/arXiv-2604.07101-b31b1b.svg" alt="arXiv"></a>
   <a href="https://huggingface.co/datasets/wqz995/SurFITR"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Dataset-yellow.svg" alt="HuggingFace"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Appendix-grey.svg" alt="Appendix"></a>
+  <a href="https://drive.google.com/file/d/1OaYEI_iWdoCq9JH3tY52qxV9P1Tu7Pvo/view?usp=sharing"><img src="https://img.shields.io/badge/Appendix-grey.svg" alt="Appendix"></a>
 </p>
 
 ---
