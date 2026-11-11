@@ -92,7 +92,7 @@ SurFITR is released under the [CC BY-NC 4.0](https://creativecommons.org/license
 
 ## Citation
 
-If you find our work useful, please cite:
+If you find SurFITR useful for your research, please cite our paper.
 
 ```bibtex
 @inproceedings{wang2026surfitr,
